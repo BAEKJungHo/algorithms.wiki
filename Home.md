@@ -3,6 +3,7 @@
 - 이것이 코딩 테스트다 with 파이썬
 - 지은이 : 나동빈
 - 출판사 : 한빛 미디어
+- [GitHub Repository](https://github.com/ndb796/python-for-coding-test)
 
 해당 책을 참고해서 정리한 내용들이 많습니다.
 
